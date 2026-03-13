@@ -30,7 +30,7 @@ cd projeto-cypress-cadastro
 
 Instale as dependências:
 npm install
-# ou
+
 yarn install
 
 
