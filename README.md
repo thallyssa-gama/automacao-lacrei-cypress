@@ -148,7 +148,7 @@ Workflow: .github/workflows/main.yml
 ## 🔗 Documentação Detalhada
 Toda a análise estratégica, bug reports e evidências detalhadas estão centralizadas no Notion:
 
-👉 Acessar Documentação no Notion https://www.notion.so/Execu-o-de-Testes-Lacrei-Sa-de-320437a022aa80b3ab54e9fa85ec306f?source=copy_link
+👉 Acessar Documentação no [Notion.com/thallyssa-gama](https://www.notion.so/Execu-o-de-Testes-Lacrei-Sa-de-320437a022aa80b3ab54e9fa85ec306f?source=copy_link)
 
 
 
