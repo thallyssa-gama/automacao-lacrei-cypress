@@ -1,0 +1,28 @@
+Falha no Redirecionamento de Recuperação de Senha
+
+**ID:** `BUG-CT20` | **Status:** `🔴 Reportado`
+
+### ℹ️ Informações Gerais
+
+- **Severidade:** 🔴 Crítica
+- **Impacto:** ⛔ Bloqueante (Impede o usuário de recuperar o acesso à conta)
+- **Ambiente:** [Staging - Lacrei Saúde](https://paciente-staging.lacreisaude.com.br/)
+- **Relatado por:** Thallyssa QA Team
+
+### 📝 Descrição
+
+Ao acionar a funcionalidade **"Esqueci minha senha"** na tela de login, o sistema falha ao carregar a interface de recuperação. Ocorre um redirecionamento inesperado (loop) que devolve o usuário à tela de login inicial, impossibilitando a redefinição de credenciais.
+
+### 🚀 Passos para Reprodução
+
+1. Acessar a URL: [`https://paciente-staging.lacreisaude.com.br/`](https://paciente-staging.lacreisaude.com.br/)
+2. No formulário de login, preencher o campo de **e-mail**.
+3. Clicar no link **"Esqueci minha senha"**.
+4. Observar o comportamento da página e a alteração da URL no navegador.
+
+### 📊 Análise de Resultados
+
+- **Resultado Esperado:** O sistema deve carregar a página de recuperação de senha (ex: recuperar_senha ou similar).
+- **Resultado Atual:** A página realiza um *refresh* e redireciona o usuário imediatamente para a tela de login inicial (login).
+
+Evidências: bug_recuperar_senha.mp4
