@@ -27,8 +27,7 @@ O cenário principal de cadastro foi validado com sucesso, garantindo que o flux
 | ID | Cenário | Status | Observação |
 | :--- | :--- | :--- | :--- |
 | **CT01** | Cadastrar Usuário  | ✅ **Passou** | Redirecionamento e mensagem de sucesso validados. |
-| **CT02** | Termos e Privacidade | ✅ **Passou** | Interação com checkboxes obrigatórios funcional. |
-| **CT03** | Validação de Idade | ✅ **Passou** | Confirmação de maioridade (+18) validada. |
+
 
 ---
 
