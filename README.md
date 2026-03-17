@@ -132,9 +132,37 @@ Funcionalidade: Cadastro
     E clico em "Cadastrar"
     Então devo ver uma mensagem "Estamos quase lá..."
 ```
+## 📂 Estrutura do Repositório
 
+Abaixo está a organização de pastas e arquivos do projeto de automação da **Lacrei Saúde**, estruturado para suportar testes BDD e Integração Contínua:
+
+```text
+projetoAutomacaoLaccreiSaude/
+├── .github/                   # Configurações de automação do GitHub
+│   └── workflows/
+│       └── main.yml           # Pipeline de CI (Execução automática dos testes)
+├── cypress/                   # Pasta principal do framework Cypress
+│   ├── downloads/             # Arquivos gerados durante a execução dos testes
+│   ├── e2e/                   # Testes End-to-End divididos por funcionalidade
+│   │   └── cadastro/
+│   │       ├── cadastro.feature   # Especificação dos cenários em BDD (Gherkin)
+│   │       └── cadastro.js        # Implementação técnica dos passos (Steps)
+│   ├── fixtures/              # Massas de dados estáticas (JSON)
+│   │   └── example.json       # Exemplo de payload para testes
+│   └── support/               # Comandos customizados e arquivos de suporte
+│       ├── commands.js        # Reutilização de funções (Custom Commands)
+│       └── e2e.js             # Configurações e hooks globais
+├── documentacao/              # Gestão de evidências e artefatos de QA
+│   ├── Bugs/                  # Gravações (.mp4) e logs de falhas encontradas
+│   ├── Evidencias/            # Prints e logs de sucessos (por fluxo)
+│   └── TestesManuais/         # Documentação de validações não automatizadas
+├── node_modules/              # Dependências instaladas do projeto
+├── cypress.config.js          # Arquivo de configuração principal do Cypress
+├── package.json               # Gerenciador de dependências e scripts npm
+├── package-lock.json          # Trava de versões das dependências
+└── README.md                  # Documentação principal do projeto
 ---
-
+```
 ## CI/CD – GitHub Actions
 Este projeto possui pipeline configurado para:
 
